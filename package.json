@@ -52,7 +52,7 @@
     "build:market": "node scripts/build-market.mjs",
     "test:maintenance:electron": "node scripts/check-maintenance-runtime.mjs"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "deepseek",
     "deepseek-harness",

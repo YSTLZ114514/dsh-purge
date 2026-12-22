@@ -272,3 +272,7 @@ npm run smoke            # 发行包冒烟
 ### DSH Store 收录信息
 
 DSH Store 申请必须填写 **Plugin path：`.`**，安装根目录的 `dsh-purge-community`；不要留空或选独立面板包。逐版本兼容声明已放入 manifest，未验证版本保持 `unknown`。元数据修正不等于市场已批准安装；[路径、兼容证据和收录边界](docs/DSH-STORE.md)。
+
+## 许可范围
+
+本仓库中由 YSTLZ114514 有权授权的原创部分采用 [MITNC-1.0](LICENSE)，排除 Anthropic 等协议列明的主体，其他使用者可按条款商用。上游代码和第三方内容沿用各自许可，既有授权保持有效。
